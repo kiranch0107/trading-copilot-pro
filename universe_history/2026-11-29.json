@@ -1,0 +1,76 @@
+{
+  "as_of": "2026-11-29",
+  "taken_at": "2026-11-29T20:49:20",
+  "tickers": [
+    "WMT",
+    "ACN",
+    "PG",
+    "LLY",
+    "TSLA",
+    "ABBV",
+    "V",
+    "AAPL"
+  ],
+  "passed_gates": 50,
+  "pool_size": 83,
+  "sector_mix": {
+    "Staples": 2,
+    "Tech": 2,
+    "Health": 2,
+    "ConsDisc": 1,
+    "Financials": 1
+  },
+  "rs_lookback": 63,
+  "top_n": 8,
+  "max_per_sector": 2,
+  "detail": [
+    {
+      "ticker": "WMT",
+      "rs": 34.47,
+      "price": 133.13,
+      "dollar_vol_m": 3155.6
+    },
+    {
+      "ticker": "ACN",
+      "rs": 32.88,
+      "price": 241.84,
+      "dollar_vol_m": 1201.8
+    },
+    {
+      "ticker": "PG",
+      "rs": 25.56,
+      "price": 172.86,
+      "dollar_vol_m": 1661.4
+    },
+    {
+      "ticker": "LLY",
+      "rs": 23.87,
+      "price": 1392.38,
+      "dollar_vol_m": 4454.2
+    },
+    {
+      "ticker": "TSLA",
+      "rs": 20.03,
+      "price": 400.0,
+      "dollar_vol_m": 13551.6
+    },
+    {
+      "ticker": "ABBV",
+      "rs": 19.58,
+      "price": 291.88,
+      "dollar_vol_m": 1666.4
+    },
+    {
+      "ticker": "V",
+      "rs": 17.9,
+      "price": 429.56,
+      "dollar_vol_m": 3006.8
+    },
+    {
+      "ticker": "AAPL",
+      "rs": 17.48,
+      "price": 358.54,
+      "dollar_vol_m": 17580.8
+    }
+  ]
+}
