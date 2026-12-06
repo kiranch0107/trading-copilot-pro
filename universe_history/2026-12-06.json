@@ -1,0 +1,76 @@
+{
+  "as_of": "2026-12-06",
+  "taken_at": "2026-12-06T20:50:54",
+  "tickers": [
+    "PANW",
+    "ACN",
+    "LLY",
+    "PG",
+    "LMT",
+    "WMT",
+    "UPS",
+    "TSLA"
+  ],
+  "passed_gates": 48,
+  "pool_size": 83,
+  "sector_mix": {
+    "Tech": 2,
+    "Health": 1,
+    "Staples": 2,
+    "Industrials": 2,
+    "ConsDisc": 1
+  },
+  "rs_lookback": 63,
+  "top_n": 8,
+  "max_per_sector": 2,
+  "detail": [
+    {
+      "ticker": "PANW",
+      "rs": 45.48,
+      "price": 466.61,
+      "dollar_vol_m": 3293.3
+    },
+    {
+      "ticker": "ACN",
+      "rs": 42.91,
+      "price": 256.63,
+      "dollar_vol_m": 1073.0
+    },
+    {
+      "ticker": "LLY",
+      "rs": 29.37,
+      "price": 1424.07,
+      "dollar_vol_m": 4291.3
+    },
+    {
+      "ticker": "PG",
+      "rs": 25.57,
+      "price": 175.88,
+      "dollar_vol_m": 1565.3
+    },
+    {
+      "ticker": "LMT",
+      "rs": 24.85,
+      "price": 627.11,
+      "dollar_vol_m": 693.3
+    },
+    {
+      "ticker": "WMT",
+      "rs": 23.78,
+      "price": 126.76,
+      "dollar_vol_m": 3095.9
+    },
+    {
+      "ticker": "UPS",
+      "rs": 21.9,
+      "price": 119.1,
+      "dollar_vol_m": 622.0
+    },
+    {
+      "ticker": "TSLA",
+      "rs": 21.44,
+      "price": 410.65,
+      "dollar_vol_m": 12457.9
+    }
+  ]
+}
