@@ -38,7 +38,7 @@
     "signal_key": "CMG|Bullish|2026-12-01",
     "underlying_at_entry": 38.65,
     "traded_at": "2026-12-02 11:14 ET",
-    "last_check_epoch": 1796657431.8821943,
+    "last_check_epoch": 1796659236.4057856,
     "status": "OPEN",
     "exit_alerted": false,
     "unpriced_alerted_on": "2026-12-07"
