@@ -1,1 +1,45 @@
-[]
+[
+  {
+    "id": "OPT_CMG_1796625111_4cef3bf851798663",
+    "ticker": "CMG",
+    "right": "CALL",
+    "strike": 40.0,
+    "expiry": "2026-12-31",
+    "contracts": 1.0,
+    "entry_premium": 0.76,
+    "rules": {
+      "tp_pct": 200,
+      "sl_pct": 50,
+      "dte_exit": 7,
+      "max_hold_bars": 0,
+      "invalidate_ema": true,
+      "underlying_target": 42.0
+    },
+    "entry_features": {
+      "adx": 37.5206,
+      "rsi": 68.4376,
+      "atr": 1.1196,
+      "close": 38.65,
+      "ema20": 36.4548,
+      "ema50": 34.7472,
+      "volume": 11398100.0,
+      "vol_avg20": 13391645.0,
+      "rvol": 0.851,
+      "ext_atr": 1.961,
+      "rs_20d": 0.0985,
+      "regime": "Bear",
+      "captured": "2026-12-07 01:31 ET"
+    },
+    "notes": "Bought on 12/2 thru Alert",
+    "opened": "2026-12-07 01:31 ET",
+    "opened_epoch": 1796625111.849035,
+    "mode": "live",
+    "source": "signal",
+    "signal_key": "CMG|Bullish|2026-12-01",
+    "underlying_at_entry": 38.65,
+    "traded_at": "2026-12-02 11:14 ET",
+    "last_check_epoch": 1796625111.849035,
+    "status": "OPEN",
+    "exit_alerted": false
+  }
+]
