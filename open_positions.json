@@ -38,10 +38,10 @@
     "signal_key": "CMG|Bullish|2026-12-01",
     "underlying_at_entry": 38.65,
     "traded_at": "2026-12-02 11:14 ET",
-    "last_check_epoch": 1796675428.7719157,
+    "last_check_epoch": 1796740234.2613575,
     "status": "OPEN",
     "exit_alerted": false,
-    "unpriced_alerted_on": "2026-12-07"
+    "unpriced_alerted_on": "2026-12-08"
   },
   {
     "id": "OPT_CMG_1796671174_d5bad377043aa342",
@@ -82,8 +82,9 @@
     "signal_key": "CMG|Bullish|2026-12-01",
     "underlying_at_entry": 38.72,
     "traded_at": "2026-12-02 14:18 ET",
-    "last_check_epoch": 1796675428.7719157,
+    "last_check_epoch": 1796740234.2613575,
     "status": "OPEN",
-    "exit_alerted": false
+    "exit_alerted": false,
+    "unpriced_alerted_on": "2026-12-08"
   }
 ]
