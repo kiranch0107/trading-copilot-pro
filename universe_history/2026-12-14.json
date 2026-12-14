@@ -1,0 +1,76 @@
+{
+  "as_of": "2026-12-14",
+  "taken_at": "2026-12-14T03:57:08",
+  "tickers": [
+    "AMGN",
+    "ACN",
+    "LLY",
+    "PG",
+    "PANW",
+    "LMT",
+    "MA",
+    "V"
+  ],
+  "passed_gates": 40,
+  "pool_size": 83,
+  "sector_mix": {
+    "Health": 2,
+    "Tech": 2,
+    "Staples": 1,
+    "Industrials": 1,
+    "Financials": 2
+  },
+  "rs_lookback": 63,
+  "top_n": 8,
+  "max_per_sector": 2,
+  "detail": [
+    {
+      "ticker": "AMGN",
+      "rs": 31.11,
+      "price": 472.32,
+      "dollar_vol_m": 1247.2
+    },
+    {
+      "ticker": "ACN",
+      "rs": 29.83,
+      "price": 238.93,
+      "dollar_vol_m": 1086.0
+    },
+    {
+      "ticker": "LLY",
+      "rs": 28.09,
+      "price": 1374.86,
+      "dollar_vol_m": 4166.1
+    },
+    {
+      "ticker": "PG",
+      "rs": 25.73,
+      "price": 173.06,
+      "dollar_vol_m": 1551.4
+    },
+    {
+      "ticker": "PANW",
+      "rs": 24.92,
+      "price": 439.82,
+      "dollar_vol_m": 3805.5
+    },
+    {
+      "ticker": "LMT",
+      "rs": 22.6,
+      "price": 610.34,
+      "dollar_vol_m": 658.8
+    },
+    {
+      "ticker": "MA",
+      "rs": 22.44,
+      "price": 661.33,
+      "dollar_vol_m": 1828.9
+    },
+    {
+      "ticker": "V",
+      "rs": 21.73,
+      "price": 429.4,
+      "dollar_vol_m": 2712.7
+    }
+  ]
+}
