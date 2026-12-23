@@ -660,3 +660,11 @@
 {"anchor": "2026-11-20", "closes_hash": "14db647e7fd289f3", "date": "2026-11-20", "kind": "premium", "premium": 11.0873, "realised": 12.1862, "sessions": 21, "ticker": "PG", "window_end": "2026-12-22", "window_start": "2026-11-23"}
 {"anchor": "2026-11-20", "closes_hash": "93cf1f217227bc0f", "date": "2026-11-20", "kind": "premium", "premium": 7.0185, "realised": 32.2826, "sessions": 21, "ticker": "TMO", "window_end": "2026-12-22", "window_start": "2026-11-23"}
 {"anchor": "2026-11-20", "closes_hash": "f5386d35881dcf6e", "date": "2026-11-20", "kind": "premium", "premium": 11.3455, "realised": 19.9937, "sessions": 21, "ticker": "V", "window_end": "2026-12-22", "window_start": "2026-11-23"}
+{"date": "2026-12-23", "dte": 23, "expiry": "2027-01-15", "iv": 40.9125, "kind": "iv", "rv20": 50.1088, "source": "yahoo", "spot": 223.89, "strike": 225.0, "ticker": "ACN"}
+{"date": "2026-12-23", "dte": 23, "expiry": "2027-01-15", "iv": 29.0443, "kind": "iv", "rv20": 28.6717, "source": "yahoo", "spot": 473.88, "strike": 475.0, "ticker": "AMGN"}
+{"date": "2026-12-23", "dte": 23, "expiry": "2027-01-15", "iv": 30.2253, "kind": "iv", "rv20": 42.594, "source": "yahoo", "spot": 27.1, "strike": 27.5, "ticker": "CMCSA"}
+{"date": "2026-12-23", "dte": 23, "expiry": "2027-01-15", "iv": 19.8433, "kind": "iv", "rv20": 19.9582, "source": "yahoo", "spot": 673.37, "strike": 675.0, "ticker": "MA"}
+{"date": "2026-12-23", "dte": 23, "expiry": "2027-01-15", "iv": 46.9366, "kind": "iv", "rv20": 65.1082, "source": "yahoo", "spot": 496.6, "strike": 500.0, "ticker": "PANW"}
+{"date": "2026-12-23", "dte": 23, "expiry": "2027-01-15", "iv": 16.8038, "kind": "iv", "rv20": 13.0025, "source": "yahoo", "spot": 175.13, "strike": 175.0, "ticker": "PG"}
+{"date": "2026-12-23", "dte": 23, "expiry": "2027-01-15", "iv": 23.4383, "kind": "iv", "rv20": 26.0785, "source": "yahoo", "spot": 113.98, "strike": 115.0, "ticker": "UPS"}
+{"date": "2026-12-23", "dte": 23, "expiry": "2027-01-15", "iv": 18.4701, "kind": "iv", "rv20": 20.1847, "source": "yahoo", "spot": 440.76, "strike": 440.0, "ticker": "V"}
