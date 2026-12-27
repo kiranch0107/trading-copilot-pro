@@ -1,0 +1,76 @@
+{
+  "as_of": "2026-12-27",
+  "taken_at": "2026-12-27T18:12:12",
+  "tickers": [
+    "PANW",
+    "ACN",
+    "CMCSA",
+    "UPS",
+    "V",
+    "CME",
+    "PG",
+    "LMT"
+  ],
+  "passed_gates": 50,
+  "pool_size": 83,
+  "sector_mix": {
+    "Tech": 2,
+    "Comms": 1,
+    "Industrials": 2,
+    "Financials": 2,
+    "Staples": 1
+  },
+  "rs_lookback": 63,
+  "top_n": 8,
+  "max_per_sector": 2,
+  "detail": [
+    {
+      "ticker": "PANW",
+      "rs": 37.71,
+      "price": 500.95,
+      "dollar_vol_m": 3719.1
+    },
+    {
+      "ticker": "ACN",
+      "rs": 32.23,
+      "price": 225.76,
+      "dollar_vol_m": 1406.2
+    },
+    {
+      "ticker": "CMCSA",
+      "rs": 28.91,
+      "price": 27.36,
+      "dollar_vol_m": 819.2
+    },
+    {
+      "ticker": "UPS",
+      "rs": 26.57,
+      "price": 115.13,
+      "dollar_vol_m": 543.2
+    },
+    {
+      "ticker": "V",
+      "rs": 25.82,
+      "price": 447.41,
+      "dollar_vol_m": 2689.8
+    },
+    {
+      "ticker": "CME",
+      "rs": 25.77,
+      "price": 321.96,
+      "dollar_vol_m": 611.0
+    },
+    {
+      "ticker": "PG",
+      "rs": 24.73,
+      "price": 176.49,
+      "dollar_vol_m": 1542.7
+    },
+    {
+      "ticker": "LMT",
+      "rs": 24.29,
+      "price": 624.79,
+      "dollar_vol_m": 641.3
+    }
+  ]
+}
